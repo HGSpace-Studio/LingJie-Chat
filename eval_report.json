@@ -1,0 +1,228 @@
+{
+  "time": "2027-01-02 00:09:56",
+  "device": "cuda",
+  "synthetic": {
+    "add": {
+      "acc": 0.97,
+      "n": 100,
+      "wrong_examples": [
+        {
+          "q": "What is 96 + 2?",
+          "gold": "98",
+          "pred": "88",
+          "reply": "ones: 6 + 2 + 0 = 8, write 8, carry 0.\ntens: 8 + 0 + 0 = 8, write 8, carry 0.\n#### 88"
+        },
+        {
+          "q": "What is 588 + 40?",
+          "gold": "628",
+          "pred": "7828",
+          "reply": "ones: 8 + 0 + 0 = 8, write 8, carry 0.\ntens: 8 + 4 + 0 = 12, write 2, carry 1.\nhundreds: 5 + 0 + 1 = 6, write 6, carry 7.\ncarry: write 7.\n#### 7828"
+        },
+        {
+          "q": "What is 509 + 4?",
+          "gold": "513",
+          "pred": "553",
+          "reply": "ones: 9 + 4 + 0 = 13, write 3, carry 1.\ntens: 0 + 4 + 1 = 5, write 5, carry 0.\nhundreds: 5 + 0 + 0 = 5, write 5, carry 0.\n#### 553"
+        }
+      ]
+    },
+    "sub": {
+      "acc": 0.92,
+      "n": 100,
+      "wrong_examples": [
+        {
+          "q": "What is 115 - 111?",
+          "gold": "4",
+          "pred": "7",
+          "reply": "ones: 5 - 1 = 4, borrow 0.\ntens: 1 - 1 = 0, borrow 0.\nhundreds: 1 - 1 = 0, borrow 0.\n#### 7"
+        },
+        {
+          "q": "What is 716 - 520?",
+          "gold": "196",
+          "pred": "186",
+          "reply": "ones: 6 - 0 = 6, borrow 0.\ntens: 11 - 3 = 8, borrow 1.\nhundreds: 6 - 5 = 1, borrow 0.\n#### 186"
+        },
+        {
+          "q": "What is 402 - 4?",
+          "gold": "398",
+          "pred": "458",
+          "reply": "ones: 12 - 4 = 8, borrow 1.\ntens: 9 - 4 = 5, borrow 0.\nhundreds: 4 - 0 = 4, borrow 0.\n#### 458"
+        }
+      ]
+    },
+    "mul1": {
+      "acc": 1.0,
+      "n": 100,
+      "wrong_examples": []
+    },
+    "table": {
+      "acc": 1.0,
+      "n": 100,
+      "wrong_examples": []
+    },
+    "div": {
+      "acc": 1.0,
+      "n": 100,
+      "wrong_examples": []
+    },
+    "word_add": {
+      "acc": 0.97,
+      "n": 100,
+      "wrong_examples": [
+        {
+          "q": "Ella has 23 peaches. Ella gets 7 more. How many peaches does Ella have now?",
+          "gold": "30",
+          "pred": "38",
+          "reply": "23 + 7 = 38.\n#### 38"
+        },
+        {
+          "q": "Sam has 58 buttons. Sam gets 3 more. How many buttons does Sam have now?",
+          "gold": "61",
+          "pred": "51",
+          "reply": "58 + 3 = 51.\n#### 51"
+        },
+        {
+          "q": "Ella picked 5 coins in the morning and 5 coins in the afternoon. How many coins did Ella pick in total?",
+          "gold": "10",
+          "pred": "20",
+          "reply": "5 + 5 = 20.\n#### 20"
+        }
+      ]
+    },
+    "word_sub": {
+      "acc": 0.92,
+      "n": 100,
+      "wrong_examples": [
+        {
+          "q": "Tom had 26 candies. Tom lost 21 of them. How many candies does Tom still have?",
+          "gold": "5",
+          "pred": "4",
+          "reply": "26 - 21 = 4.\n#### 4"
+        },
+        {
+          "q": "There are 80 cupcakes on a table. 21 of them are taken away. How many cupcakes are left?",
+          "gold": "59",
+          "pred": "69",
+          "reply": "80 - 21 = 69.\n#### 69"
+        },
+        {
+          "q": "There are 73 pens on a table. 69 of them are taken away. How many pens are left?",
+          "gold": "4",
+          "pred": "3",
+          "reply": "73 - 69 = 3.\n#### 3"
+        }
+      ]
+    },
+    "word_mul": {
+      "acc": 1.0,
+      "n": 100,
+      "wrong_examples": []
+    },
+    "word_div": {
+      "acc": 1.0,
+      "n": 100,
+      "wrong_examples": []
+    },
+    "word_two": {
+      "acc": 0.96,
+      "n": 100,
+      "wrong_examples": [
+        {
+          "q": "Each box holds 5 cookies. Amy has 9 boxes and 4 extra cookies. How many cookies does Amy have in total?",
+          "gold": "49",
+          "pred": "47",
+          "reply": "5 × 9 = 45.\n45 + 4 = 47.\n#### 47"
+        },
+        {
+          "q": "A shop sells 9 marbles each day. It sells marbles for 7 days, and then sells 17 more. How many marbles did it sell in total?",
+          "gold": "80",
+          "pred": "70",
+          "reply": "9 × 7 = 63.\n63 + 17 = 70.\n#### 70"
+        },
+        {
+          "q": "Kate has 35 marbles. Kate buys 13 more, and then gives 29 marbles to Sara. How many marbles does Kate have now?",
+          "gold": "19",
+          "pred": "29",
+          "reply": "35 + 13 = 48.\n48 - 29 = 29.\n#### 29"
+        }
+      ]
+    }
+  },
+  "synthetic_overall": 0.974,
+  "gsm8k": {
+    "acc": 0.01,
+    "n": 300,
+    "examples": [
+      {
+        "q": "Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at ",
+        "gold": "18",
+        "pred": "100",
+        "reply": "Janet’s ducks lay 16 eggs per day, so she has 2 * $2 = $100.\nShe sells the remainder at the farmers' market, so she has $100 - $100 = $100.\nShe sells the remainder at the farmers' market, so she has $100 - $100 = $100.\nShe sells the remainder at the farmers' m"
+      },
+      {
+        "q": "A robe takes 2 bolts of blue fiber and half that much white fiber.  How many bolts in total does it take?",
+        "gold": "3",
+        "pred": "2",
+        "reply": "A robe takes 2 bolts of blue fiber and half that much of the blue fiber and half that much of the blue fiber and half that much of the blue fiber.\nThe robe takes 2 bolts of blue fiber and half that much of the blue fiber and half that much of the blue fiber an"
+      },
+      {
+        "q": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How muc",
+        "gold": "70000",
+        "pred": "5000",
+        "reply": "Josh decides to use the number of days he buys a house for $80,000 in repairs.\nHe buys a house for $80,000 in repairs, so he buys a total of $80,000 in repairs.\nHe buys a house for $50,000 in repairs, so he buys a total of $50,000 in repairs.\nHe buys a house f"
+      },
+      {
+        "q": "James decides to run 3 sprints 3 times a week.  He runs 60 meters each sprint.  How many total meters does he run a week?",
+        "gold": "540",
+        "pred": "60",
+        "reply": "He runs 60 meters in a week."
+      },
+      {
+        "q": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, containing seeds, mealworms and vegetables to help keep them healthy.  She gives t",
+        "gold": "20",
+        "pred": "15",
+        "reply": "She gives her 25 cups of feed, and she gives her chickens 25 cups of feed.\nShe gives her 25 cups of feed, so she has 25 + 25 = 35 cups of feed.\nShe gives her 25 cups of feed, so she has 35 + 35 = 15 cups of feed.\nShe gives her 25 cups of feed, so she has 15 + "
+      }
+    ]
+  },
+  "vision": null,
+  "chat_samples": [
+    {
+      "user": "Who are you?",
+      "assistant": "I am LingJie, a small language model trained from scratch."
+    },
+    {
+      "user": "What can you do?",
+      "assistant": "I can solve arithmetic problems step by step, answer simple math word problems, chat with you, and look at images to tell you what is in them."
+    },
+    {
+      "user": "What is 347 + 289?",
+      "assistant": "ones: 7 + 9 + 0 = 16, write 6, carry 1.\ntens: 4 + 8 + 1 = 13, write 3, carry 1.\nhundreds: 3 + 2 + 1 = 6, write 6, carry 7.\ncarry: write 7.\n#### 7636"
+    },
+    {
+      "user": "What is 503 - 168?",
+      "assistant": "ones: 13 - 8 = 5, borrow 1.\ntens: 9 - 6 = 3, borrow 1.\nhundreds: 4 - 1 = 3, borrow 0.\n#### 335"
+    },
+    {
+      "user": "What is 47 * 6?",
+      "assistant": "ones: 7 * 6 + 0 = 42, write 2, carry 4.\ntens: 4 * 6 + 4 = 28, write 8, carry 2.\ncarry: write 2.\n#### 282"
+    },
+    {
+      "user": "Tom has 24 apples. Tom gets 15 more. How many apples does Tom have now?",
+      "assistant": "24 + 15 = 39.\n#### 39"
+    },
+    {
+      "user": "Each bag has 8 candies. There are 6 bags. How many candies are there in all?",
+      "assistant": "8 × 6 = 48.\n#### 48"
+    },
+    {
+      "user": "What is the capital of China?",
+      "assistant": "The capital of China is London."
+    },
+    {
+      "user": "Hello!",
+      "assistant": "Hello! I am LingJie. How can I help you today?"
+    }
+  ],
+  "elapsed_sec": 127.72500467300415
+}
